@@ -1,0 +1,13 @@
+# requirements generated from notebook imports
+# Core data stack
+numpy>=1.21.0
+pandas>=1.5.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Machine learning
+scikit-learn>=1.2.0
+xgboost>=1.7.0
+
+# Notebook/runtime
+notebook>=6.5.0
